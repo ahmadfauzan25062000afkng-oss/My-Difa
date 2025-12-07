@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Contac-difa</title>
+</head>
+<body>
+
+  <section id="contact" class="section-content bg-light">
+    <div class="container">
+      <h2>Kontak Kami</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h4>Informasi Kontak</h4>
+          <p>
+            <i class="fas fa-map-marker-alt"></i> Alamat: Jl.komarudin lama Gg.H.Ghozali No.6, Rt.14/Rw.05, Kel.cakung, Kota.Jakarta Timur,13950
+          </p>
+          <p>
+            <i class="fas fa-envelope"></i> Email: ahmadfauzan25062000afkng@gmail.com
+          </p>
+          <p>
+            <i class="fas fa-phone"></i> Telepon: +62 8121 8662 817
+          </p>
+        </div>
+        <div class="contact-form">
+          <h4>Kirim Pesan</h4>
+          <form action="#" method="POST">
+            <input type="text" placeholder="Nama Anda" required>
+            <input type="email" placeholder="Email Anda" required>
+            <textarea rows="5" placeholder="Pesan Anda" required></textarea>
+            <button type="submit" class="btn">Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div class="container">
+        <p class="copyright">
+          &copy; 2025 MY-WEBSITE. Hak Cipta Dilindungi Undang-Undang.
+        </p>
+      </div>
+    </footer>
+  </section>
+  <style>
+    /* --- Styling Dasar dan Reset --- */
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #f4f4f9;
+      /* Latar belakang abu-abu muda */
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* --- Container Formulir Utama --- */
+    .contact-container {
+      background-color: #ffffff;
+      /* Latar belakang putih untuk formulir */
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      /* Efek bayangan lembut */
+      max-width: 500px;
+      width: 100%;
+    }
+
+    /* --- Header Formulir --- */
+    h1 {
+      color: #333333;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    /* --- Label Input --- */
+    label {
+      display: block;
+      margin-bottom: 5px;
+      color: #555555;
+      font-weight: bold;
+    }
+
+    /* --- Input Field dan Textarea --- */
+    input,
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      border: 1px solid #cccccc;
+      border-radius: 5px;
+      box-sizing: border-box;
+      /* Memastikan padding tidak menambah lebar */
+      font-size: 16px;
+    }
+
+    input:focus,
+    input[type="email"]:focus,
+    textarea:focus {
+      border-color: #007bff;
+      /* Warna biru saat fokus */
+      outline: none;
+    }
+
+    /* --- Tombol Submit --- */
+    .submit-btn {
+      width: 100%;
+      background-color: #007bff;
+      /* Warna biru */
+      color: white;
+      padding: 14px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 18px;
+      transition: background-color 0.3s ease;
+      /* Transisi halus saat hover */
+    }
+
+    .submit-btn:hover {
+      background-color: #0056b3;
+      /* Warna biru lebih gelap saat hover */
+    }
+    .footer {
+      margin-top: 20px;
+      display: block;
+    }
+  </style>
+
+  <!-- Script sederhana untuk menu mobile toggle -->
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('#main-nav ul');
+
+    menuToggle.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

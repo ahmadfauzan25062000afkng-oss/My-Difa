@@ -1,0 +1,169 @@
+body {
+  font: 16px/28px arial,sans-serif;
+  background-color: darkgray;
+  background-image: url(images/doodles.png);
+}
+
+.judul {
+  padding: 20px;
+  font-variant: small-caps;
+  font-family: arial, sans-serif;
+  font-size: 35px;
+}
+.container {
+  width: 1000px;
+  margin: 50px auto;
+  background-color: ghostwhite;
+  position: relative;
+  border-radius: 15px 15px 0 0;
+}
+.toko {
+  width: 70px;
+  height: 70px;
+  background-image: url(images/com.png);
+  background-size: cover;
+  display: inline-block;
+  background-repeat: repeat;
+  font-size: 0;
+  position: absolute;
+  top: 50px;
+  right: 10px;
+
+}
+.header {
+  padding: 10px;
+  padding-bottom: 5px;
+  margin-top: -30px;
+}
+.header,judul {
+  font-size: 20px;
+  font-weight: bold;
+}
+ul {
+  margin-top: 10px;
+  margin-left: -23px;
+}
+.header ul li {
+  display: inline-block;
+  margin-top: -150px;
+  margin-right: 20px;
+}
+.header a {
+  text-decoration: none;
+  color: lightblue;
+  padding: 8px;
+}
+.header a:hover {
+  background-color: lightblue;
+  color: white;
+}
+.hero {
+  height: 900px;
+  background-image: url(images/A.jpg);
+  background-size: cover;
+  background-position: 0 -100px;
+  border-top: 20px solid lightblue;
+  border-bottom: 20px solid lightblue;
+  box-sizing: border-box;
+}
+.main {
+  width: 600px;
+  box-sizing: border-box;
+  margin-right: 1px;
+  font-family: arial,sans-serif;
+  padding: 50px;
+  float: left;
+  margin-top: -1000px;
+}
+.main,h2 {
+  font-size: 20px;
+  text-decoration: underline;
+  margin-top: 100px;
+
+}
+.main,h3 {
+  font-size: 15px;
+  margin-top: -15px;
+  text-decoration: none;
+}
+.penulis a {
+  color: coral;
+  text-decoration: none;
+}
+.penulis {
+  margin-top: -50px;
+}
+.main,p {
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+.estetika {
+  margin-top: -20px;
+}
+.content,saidbar {
+  margin-top: -50px;
+}
+.saidbar {
+  width: 300px;
+  float: right;
+}
+.saidbar,h3 {
+  font-weight: bold;
+  padding: 40px;
+  margin-top: 20px;
+}
+.tentang {
+  margin-left: -45px;
+  position: relative;
+  top: 35px;
+  font-size: 18px;
+}
+.saidbar img {
+  margin-top: -50px;
+  width: 150px;
+  height: 150px;
+  float: left;
+}
+.img1 {
+  position: relative;
+  top: 30px;
+}
+.p {
+  font: 14px/27px arial;
+}
+
+.saidbar,p {
+  margin-top: -10px;
+  font-weight: normal;
+  margin-bottom: 20px;
+}
+.footer {
+  background-color: #333;
+  border-radius: 0 0 15px 15px;
+  display: flex;
+}
+.footer, .copy {
+  justify-content: center;
+  align-items: center;
+  background-color: #333;
+  padding: 10px;
+  border-radius: 0 0 15px 15px;
+  color: white;
+  text-align: center;
+  font-size: 14px;
+  padding-top: 20px;
+}
+
+/* micro clearfix */
+.cf:before,
+.cf:after {
+  content: " ";
+  display: table;
+}
+
+.cf:after {
+  clear: both;
+}
+.cf {
+  zoom: 1;
+}

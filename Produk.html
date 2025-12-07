@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Produk-difa</title>
+</head>
+<body>
+  <div class="container">
+    <h2>Produk Unggulan</h2>
+    <div class="product-grid">
+      <!-- Contoh Produk 1: Parfum Mobil (sesuai gambar) -->
+      <div class="product-item">
+        <div>
+          <img src="../images/produk.png" class="image-placeholder">
+          <p>
+            Homescents
+          </p>
+        </div>
+        <h3>Redd Diffuser My Difa</h3>
+        <p>
+          Pengharum Ruangan eksklusif dengan aroma tahan lama.
+        </p>
+        <span class="price">Rp 30.000</span>
+      </div>
+      <!-- Contoh Produk 2 -->
+      <div class="product-item">
+        <div>
+          <img src="../images/produk2.png" class="image-placeholder">
+          <p>
+            Homescents
+          </p>
+        </div>
+        <h3>Produk Reed Car</h3>
+        <p>
+          kualitas terbaik dengan harga terjangkau
+        </p>
+        <span class="price">Rp 20.000</span>
+      </div>
+      <!-- Contoh Produk 3 -->
+      <div class="product-item">
+        <div>
+          <img src="../images/produk3.png" class="image-placeholder">
+          <p>
+            Homescents
+          </p>
+          <h3>parfum my-Difa</h3>
+        </div>
+        <p>
+          produk terbaru dari my-Difa.
+        </p>
+        <span class="price">Rp 15.000</span>
+      </div>
+    </div>
+  </div>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-image: url("../images/doodles.png");
+      background-attachment: fixed;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+    h2 {
+      font-family: "Proxima Nova", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      color: black;
+      /* Warna biru cerah untuk judul */
+      border-bottom: 2px solid lightblue;
+      /* Garis bawah yang stylish */
+      padding-bottom: 10px;
+    }
+
+    /* Container utama untuk grid produk */
+    .product-grid {
+      display: grid;
+      /* Menggunakan CSS Grid untuk layout 2 dimensi */
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      /* Kolom responsif, minimal 250px, selebihnya bagi rata */
+      gap: 20px;
+      /* Jarak antar item produk */
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Styling untuk setiap kartu produk */
+    .product-item {
+      background-color: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      /* Menambahkan bayangan lembut */
+      overflow: hidden;
+      /* Memastikan konten di dalam kartu tidak keluar dari sudut bulat */
+      transition: transform 0.3s ease-in-out;
+      /* Efek transisi saat hover */
+    }
+
+    .product-item:hover {
+      transform;: translateY(-5px);
+      /* Kartu sedikit naik saat dihover */
+    }
+
+    /* Placeholder gambar */
+    .image-placeholder {
+      position: relative;
+      width: 100%;
+      height: auto;
+      float: left 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+      color: lightblue;
+      border-bottom: 1px solid #ddd;
+    }
+    /* Styling untuk konten teks di dalam kartu */
+    .product-item div:nth-child(2) {
+      padding: 15px;
+      /* Jarak di dalam elemen kartu */
+    }
+
+    /* Styling untuk judul (Reed Diffuser, Aromaterapi) */
+    h3 {
+      margin-top: 0;
+      color: lightblue;
+      line-height: 1.2;
+      padding-left: 10px;
+
+      /* Mengurangi jarak baris untuk judul */
+      letter-spacing: 0.05em;
+      /* Menambahkan sedikit jarak antar huruf */
+    }
+
+    /* Styling untuk paragraf (Varian Produk, Deskripsi) */
+    p {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.5;
+      padding-left: 10px;
+      /* Jarak baris yang lebih nyaman untuk dibaca */
+      margin-bottom: 10px;
+      /* Jarak bawah antar paragraf */
+      max-width: 30em;
+      /* Membatasi lebar untuk keterbacaan optimal */
+    }
+
+    /* Styling untuk harga */
+    .price {
+      display: block;
+      font-size: 18px;
+      font-weight: bold;
+      color: black;
+      margin-top: 10px;
+      padding-left: 10px;
+      /* Tambahkan padding agar tidak terlalu mepet dengan batas bawah atau elemen lain */
+      padding-bottom: 5px;
+    }
+
+  </style>
+</body>
+</html>

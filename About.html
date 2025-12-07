@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>About-difa</title>
+</head>
+<body>
+  <div class="container">
+    <h2>Tentang Kami</h2>
+    <div class="about-content">
+      <p>
+        Kami adalah perusahaan inovatif yang didirikan pada tahun 2020. Misi utama kami adalah memberikan solusi produk dan layanan berkualitas tinggi yang secara konsisten melebihi harapan pelanggan. Kami berdedikasi untuk mendorong batas-batas inovasi dalam industri kami, memastikan setiap klien menerima nilai yang optimal.
+      </p>
+      <p>
+        Dengan tim ahli dan profesional yang sangat berpengalaman, kami siap bermitra dengan Anda untuk mencapai tujuan strategis Anda. Fokus utama kami adalah kepuasan klien yang optimal dan jaminan kualitas produk yang tak tertandingi. Keahlian kolektif kami memastikan hasil terbaik untuk setiap proyek yang kami tangani.
+      </p>
+    </div>
+  </div>
+  <style>
+    /* Import font dari Google Fonts */
+    @import url('fonts.googleapis.com');
+
+    /* Reset dasar dan styling body */
+    body {
+      font-family: 'Poppins', sans-serif;
+      /* Menggunakan font Poppins */
+      background-image: url(../images/office.jpg);
+      background-size: cover;
+      background-repeat: no-repeat;
+
+      /* Latar belakang abu-abu muda */
+      background-attachment: fixed;
+      color: #333;
+      /* Warna teks utama */
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      /* Keterbacaan yang lebih baik */
+    }
+
+    .container {
+      max-width: 1000px;
+      /* Lebar maksimum konten */
+      margin: 40px auto;
+      /* Tengahkan container */
+      padding: 20px;
+      background-color: #ffffff;
+      /* Latar belakang putih untuk konten */
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      /* Tambahkan bayangan lembut */
+      border-radius: 10px;
+      /* Sudut membulat */
+      overflow: hidden;
+    }
+
+    h2 {
+      color: black;
+      /* Warna biru cerah untuk judul */
+      border-bottom: 2px solid lightblue;
+      /* Garis bawah yang stylish */
+      padding-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .about-content {
+      display: flex;
+      /* Gunakan flexbox untuk tata letak 2 kolom */
+      flex-wrap: wrap;
+      /* Agar responsif */
+      gap: 20px;
+      /* Jarak antar kolom */
+    }
+
+    .about-content p {
+      flex: 1;
+      /* Setiap paragraf akan memakan ruang yang sama */
+      min-width: 300px;
+      /* Minimum lebar agar tidak terlalu sempit di layar kecil */
+      margin: 0;
+    }
+
+    /* Efek hover pada paragraf untuk interaktivitas */
+    .about-content p:hover {
+      color: lightblue;
+      /* Warna teks berubah saat di-hover */
+      transform: translateY(-2px);
+      /* Efek angkat sedikit */
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    /* Responsif: Tata letak menjadi satu kolom di layar yang sangat kecil */
+    @media (max-width: 600px) {
+      .about-content {
+        flex-direction: column;
+      }
+    }
+  </style>
+
+
+</body>
+</html>
